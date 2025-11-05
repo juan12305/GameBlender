@@ -1,0 +1,194 @@
+[
+    {
+        "name": "object_3_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_4_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_5_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_7_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_9_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_11_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_12_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_13_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_14_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_15_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_17_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_18_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_19_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "object_20_lev1",
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.0,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "coinobj_coin_0.001.005_lev1",
+        "x": 0.3160419464111328,
+        "y": 1.4467267990112305,
+        "z": -25.697078704833984,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "coinobj_coin_0.001.005.001_lev1",
+        "x": 14.371597290039062,
+        "y": 1.4467267990112305,
+        "z": 3.069263458251953,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "coinobj_coin_0.001.005.002_lev1",
+        "x": 20.001792907714844,
+        "y": 1.4467267990112305,
+        "z": -27.225696563720703,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "coinobj_coin_0.001.005.003_lev1",
+        "x": -18.947750091552734,
+        "y": 1.4467267990112305,
+        "z": -4.97637939453125,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "coinobj_coin_0.001.005.004_lev1",
+        "x": -18.947750091552734,
+        "y": 1.4467267990112305,
+        "z": -17.623878479003906,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "coinobj_coin_0.001.005.005_lev1",
+        "x": -8.222672462463379,
+        "y": 1.4467267990112305,
+        "z": -17.623878479003906,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "coinobj_coin_0.001.005.006_lev1",
+        "x": -8.222672462463379,
+        "y": 1.4467267990112305,
+        "z": 9.99825668334961,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "coinobj_coin_0.001.005.007_lev1",
+        "x": -18.846569061279297,
+        "y": 1.4467267990112305,
+        "z": 19.40799331665039,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "coinobj_coin_0.001.005.008_lev1",
+        "x": 9.281465530395508,
+        "y": 1.4467267990112305,
+        "z": 19.40799331665039,
+        "level": 1,
+        "role": "default"
+    },
+    {
+        "name": "coinobj_coin_0.001.005.009_lev1",
+        "x": 14.371597290039062,
+        "y": 1.4467267990112305,
+        "z": -3.4062538146972656,
+        "level": 1,
+        "role": "default"
+    }
+]
